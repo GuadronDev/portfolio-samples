@@ -1,0 +1,18 @@
+# Real estate lead matching and review
+
+A standalone, illustrative engineering sample for a real estate workflow: take a buyer brief, filter the current inventory, and return a shortlist for a human to review. It uses fictional data, no models, no accounts, no network and no production code. It does not send messages, confirm availability or run a CRM.
+
+## Run
+```sh
+python matching.py
+python -m unittest -v
+```
+
+## Decision rules
+
+1. Scope inventory to the requested region.
+2. Exclude unavailable listings and listings outside budget or below the bedroom requirement.
+3. Prefer own inventory, then lower asking price; use the listing ID for consistent ordering.
+4. Return a review decision, not a booking or an outbound message.
+
+A production implementation would obtain authorized records from the CRM and a separate inventory source. That integration, AI-assisted interpretation, and access rules are out of scope for this intentionally small sample.
