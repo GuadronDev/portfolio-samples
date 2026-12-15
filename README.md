@@ -7,6 +7,7 @@ Independent, runnable examples of business workflows and software quality checks
 | [Real estate lead matching and review](#real-estate-lead-matching-and-review) | Python, deterministic matching, human review, automated tests |
 | [Editorial delivery quality gate](editorial-quality-gate/) | Python, manifest validation, duplicate detection, review controls, automated tests |
 | [Multi-tenant access control demo](tenant-isolation-demo/) | JavaScript, Node.js, tenant isolation, role-based authorization, automated tests |
+| [Agent capability routing & approval demo](agent-routing-demo/) | Python, deterministic orchestration, exact-step approvals, capability routing, automated tests |
 
 ---
 
