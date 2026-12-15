@@ -1,5 +1,11 @@
 # Programmatic Video Engine — motion study
 
+## V2 — HyperFrames / Guadrón Studios
+
+[**View the improved Full HD vertical video, composition and QA**](hyperframes-v2/). The V2 edition uses HyperFrames, GSAP and the Guadrón Studios brand palette. The original independent Python renderer is documented below.
+
+---
+
 An independent, data-driven vertical motion graphics sample with fictional real-estate campaign copy. It converts a JSON scene manifest into an H.264 MP4 with animated wireframes, typography, transitions and a timeline indicator.
 
 ## Run
