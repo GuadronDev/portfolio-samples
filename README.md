@@ -9,7 +9,8 @@ Independent, runnable examples of business workflows and software quality checks
 | [Multi-tenant access control demo](tenant-isolation-demo/) | JavaScript, Node.js, tenant isolation, role-based authorization, automated tests |
 | [Agent capability routing & approval demo](agent-routing-demo/) | Python, deterministic orchestration, exact-step approvals, capability routing, automated tests |
 | [Intelligent CRM Dashboard](crm-dashboard-demo/) | Responsive HTML/CSS/JavaScript, lead filtering, stage management, live KPI updates |
-| [Programmatic Video Engine](programmatic-video-demo/) | Python, Pillow, FFmpeg, JSON scene manifests, motion graphics, automated tests |
+| [Programmatic Video Engine](programmatic-video-demo/) | Python, Pillow, FFmpeg, HyperFrames, GSAP, motion graphics |
+| [Premium Design System](premium-design-system/) | Semantic CSS tokens, light/dark themes, responsive UI, interactive accessible controls |
 
 ---
 
