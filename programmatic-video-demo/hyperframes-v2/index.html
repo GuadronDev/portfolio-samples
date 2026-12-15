@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Guadrón Studios | Motion study</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#0E0918;color:#F5F5F6;font-family:Inter,Arial,sans-serif}
+#gs-motion{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0E0918}
+.scene{position:absolute;inset:0;overflow:hidden;background:#0E0918}
+.scene::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 78% 34%,#341839 0%,#0E0918 68%)}
+.content{position:relative;display:flex;flex-direction:column;justify-content:center;height:100%;padding:180px 92px;gap:36px}
+.eyebrow{font-size:27px;font-weight:700;letter-spacing:4px;color:#FD751F;text-transform:uppercase}
+h1{font-family:Montserrat,Inter,Arial,sans-serif;font-size:112px;font-weight:850;line-height:1.03;letter-spacing:-4px;margin:0}
+.accent{color:#FD751F}.subtitle{font-size:43px;line-height:1.3;color:#D8D1E3;margin:0;max-width:870px}
+.art{height:620px;border:2px solid #9E8FB750;border-radius:32px;background:#181124;overflow:hidden}.art svg{width:100%;height:100%}
+.top,.bottom{position:absolute;left:92px;right:92px;display:flex;justify-content:space-between;align-items:center;z-index:10;font-size:24px;letter-spacing:2px;color:#D8D1E3}.top{top:84px;padding-bottom:25px;border-bottom:2px solid #9E8FB745}.bottom{bottom:88px;padding-top:25px;border-top:2px solid #9E8FB745}
+.brand{font-weight:800;color:#F5F5F6;letter-spacing:2px}.mark{display:inline-block;width:14px;height:14px;background:#FD751F;transform:rotate(45deg);margin-right:16px}
+.progress{position:absolute;z-index:12;bottom:51px;left:92px;width:896px;height:6px;background:#281826}.progress i{display:block;height:100%;background:linear-gradient(90deg,#FD751F,#FE1803);transform-origin:left}
+.flow{display:grid;gap:20px;height:620px;align-content:center}.node{border:2px solid #9E8FB750;background:#181124;border-radius:24px;padding:31px 36px;display:grid;grid-template-columns:100px 1fr;align-items:center;gap:20px}.node span{font-family:Montserrat,Arial,sans-serif;font-size:53px;font-weight:800;color:#FD751F}.node b{display:block;font-size:39px}.node small{display:block;font-size:26px;color:#D8D1E3;margin-top:8px}.node:last-child{border-color:#FD751F}
+.outputs{height:620px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:center}.tile{height:480px;background:#181124;border:2px solid #9E8FB750;border-radius:25px;padding:25px;display:flex;flex-direction:column;justify-content:space-between}.tile svg{width:100%;height:260px}.tile b{font-family:Montserrat,Arial,sans-serif;font-size:36px;line-height:1.06;letter-spacing:-1px}.tile small{font-size:21px;color:#D8D1E3;letter-spacing:1px}.tile:nth-child(2){transform:translateY(-25px);border-color:#FD751F}
+.wipe{position:absolute;inset:0;background:#341839;border-right:14px solid #FD751F;z-index:20;transform:scaleX(0);transform-origin:left;pointer-events:none}
+</style></head><body>
+<div id="gs-motion" data-composition-id="gs-motion" data-start="0" data-duration="9" data-width="1080" data-height="1920">
+<section class="scene clip" id="s1" data-start="0" data-duration="3" data-track-index="1"><div class="content">
+<div class="eyebrow">01 / Creative technology</div><h1>Real estate<br>in <span class="accent">motion.</span></h1>
+<div class="art" id="architecture"><svg viewBox="0 0 896 620" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="face" x2="1" y2="1"><stop stop-color="#4E1895"/><stop offset="1" stop-color="#181124"/></linearGradient></defs>
+<path d="M0 493H896 M0 526H896 M0 574H896 M55 620L448 390L841 620 M155 620L448 390L741 620 M255 620L448 390L641 620" stroke="#9E8FB74D" stroke-width="2" fill="none"/>
+<g id="building" stroke="#9E8FB7" stroke-width="2.5" stroke-linejoin="round">
+<path d="M164 470V236L358 153V414Z" fill="#281826"/><path d="M358 153L444 211V472L358 414Z" fill="#341839"/>
+<path d="M407 478V116L611 39V414Z" fill="url(#face)"/><path d="M611 39L738 130V478L611 414Z" fill="#281826"/>
+<path d="M407 116L611 39L738 130L531 210Z" fill="#4E1895"/>
+<path d="M407 177L611 99L738 190M407 235L611 157L738 248M407 293L611 215L738 306M407 351L611 273L738 364M407 409L611 331L738 422 M461 157V458M512 139V442M561 119V424M653 70V435M695 101V456 M164 290L358 209M164 346L358 265M164 401L358 321" fill="none"/>
+<path d="M407 116L611 39L738 130" fill="none" stroke="#FD751F" stroke-width="6"/></g>
+<path d="M65 534H831" stroke="#FD751F" stroke-width="3"/><text x="65" y="574" fill="#D8D1E3" font-size="21" font-family="Inter,Arial">CONCEPT GEOMETRY / FICTIONAL</text>
+</svg></div><p class="subtitle">A campaign built from structured data.</p></div></section>
+<section class="scene clip" id="s2" data-start="3" data-duration="3" data-track-index="1"><div class="content">
+<div class="eyebrow">02 / The system</div><h1>One brief.<br><span class="accent">Many scenes.</span></h1>
+<div class="flow"><div class="node"><span>01</span><div><b>Structured brief</b><small>JSON · content · timing</small></div></div><div class="node"><span>02</span><div><b>Motion composition</b><small>HTML · CSS · GSAP</small></div></div><div class="node"><span>03</span><div><b>Video renderer</b><small>HyperFrames · MP4</small></div></div></div>
+<p class="subtitle">Reusable layouts. Consistent motion.</p></div></section>
+<section class="scene clip" id="s3" data-start="6" data-duration="3" data-track-index="1"><div class="content">
+<div class="eyebrow">03 / Repeatable output</div><h1>Designed<br>to <span class="accent">scale.</span></h1>
+<div class="outputs">
+<div class="tile"><small>01 / HOOK</small><svg viewBox="0 0 220 260"><path d="M35 220V110L119 65V193L35 220 M119 65L178 100V220L119 193" fill="#341839" stroke="#9E8FB7" stroke-width="2"/><path d="M35 110L119 65L178 100" fill="none" stroke="#FD751F" stroke-width="4"/></svg><b>Real estate<br>in motion.</b></div>
+<div class="tile"><small>02 / SYSTEM</small><svg viewBox="0 0 220 260"><g fill="#281826" stroke="#FD751F" stroke-width="2"><rect x="25" y="25" width="170" height="50" rx="8"/><rect x="25" y="105" width="170" height="50" rx="8"/><rect x="25" y="185" width="170" height="50" rx="8"/></g><path d="M110 75V105M110 155V185" stroke="#9E8FB7" stroke-width="3"/></svg><b>Build.<br>Repeat.</b></div>
+<div class="tile"><small>03 / OUTPUT</small><svg viewBox="0 0 220 260"><rect x="42" y="20" width="136" height="220" rx="13" fill="#341839" stroke="#9E8FB7" stroke-width="2"/><path d="M93 95L139 130L93 165Z" fill="#FD751F"/><path d="M56 218H164" stroke="#FD751F" stroke-width="3"/></svg><b>Ready<br>for review.</b></div></div>
+<p class="subtitle">Creative production meets software.</p></div></section>
+<div id="top" class="top clip" data-start="0" data-duration="9" data-track-index="2"><span class="brand"><i class="mark"></i>GUADRÓN STUDIOS</span><span>MOTION / 01</span></div>
+<div id="bottom" class="bottom clip" data-start="0" data-duration="9" data-track-index="3"><span>GUADRONDEV / PORTFOLIO</span><span>9:16</span></div>
+<div id="progress" class="progress clip" data-start="0" data-duration="9" data-track-index="4"><i></i></div>
+<div id="wipe1" class="wipe clip" data-start="2.72" data-duration="0.56" data-track-index="5"></div>
+<div id="wipe2" class="wipe clip" data-start="5.72" data-duration="0.56" data-track-index="5"></div>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+for(const [id,t] of [['s1',0],['s2',3],['s3',6]]){
+ const a=t===0?.14:.28;
+ tl.from('#'+id+' .eyebrow',{opacity:0,x:-28,duration:.3,ease:'power2.out'},t+a);
+ tl.from('#'+id+' h1',{opacity:0,y:45,duration:.6,ease:'expo.out'},t+a+.08);
+ tl.from('#'+id+' .subtitle',{opacity:0,y:24,duration:.5,ease:'sine.out'},t+a+.38);
+}
+tl.from('#architecture',{opacity:0,scale:.97,duration:.55,ease:'power3.out'},.38);
+tl.to('#building',{x:12,y:-7,duration:2.1,ease:'sine.inOut'},.55);
+tl.from('#s2 .node',{opacity:0,x:55,stagger:.12,duration:.48,ease:'power3.out'},3.45);
+tl.from('#s3 .tile',{opacity:0,y:48,stagger:.11,duration:.5,ease:'power3.out'},6.45);
+tl.from('#top',{opacity:0,duration:.35,ease:'sine.out'},.12);
+tl.from('#bottom',{opacity:0,duration:.35,ease:'sine.out'},.22);
+tl.fromTo('#progress i',{scaleX:0},{scaleX:1,duration:9,ease:'none'},0);
+for(const [id,t] of [['wipe1',2.72],['wipe2',5.72]]){
+ tl.fromTo('#'+id,{scaleX:0,transformOrigin:'left center'},{scaleX:1,duration:.28,ease:'power2.in'},t);
+ tl.set('#'+id,{transformOrigin:'right center'},t+.28);
+ tl.to('#'+id,{scaleX:0,duration:.28,ease:'power2.out'},t+.28);
+}
+window.__timelines['gs-motion']=tl;
+</script></body></html>
