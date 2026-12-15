@@ -1,4 +1,15 @@
-# Real estate lead matching and review
+# Engineering portfolio samples
+
+Independent, runnable examples of business workflows and software quality checks. All examples use fictional data and intentionally exclude production code, client information and credentials.
+
+| Sample | Skills demonstrated |
+| --- | --- |
+| [Real estate lead matching and review](#real-estate-lead-matching-and-review) | Python, deterministic matching, human review, automated tests |
+| [Editorial delivery quality gate](editorial-quality-gate/) | Python, manifest validation, duplicate detection, review controls, automated tests |
+
+---
+
+## Real estate lead matching and review
 
 A standalone, illustrative engineering sample for a real estate workflow: take a buyer brief, filter the current inventory, and return a shortlist for a human to review. It uses fictional data, no models, no accounts, no network and no production code. It does not send messages, confirm availability or run a CRM.
 
