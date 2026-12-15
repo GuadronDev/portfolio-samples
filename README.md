@@ -8,6 +8,7 @@ Independent, runnable examples of business workflows and software quality checks
 | [Editorial delivery quality gate](editorial-quality-gate/) | Python, manifest validation, duplicate detection, review controls, automated tests |
 | [Multi-tenant access control demo](tenant-isolation-demo/) | JavaScript, Node.js, tenant isolation, role-based authorization, automated tests |
 | [Agent capability routing & approval demo](agent-routing-demo/) | Python, deterministic orchestration, exact-step approvals, capability routing, automated tests |
+| [Intelligent CRM Dashboard](crm-dashboard-demo/) | Responsive HTML/CSS/JavaScript, lead filtering, stage management, live KPI updates |
 
 ---
 
