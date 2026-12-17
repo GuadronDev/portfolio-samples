@@ -1,6 +1,20 @@
 # Engineering portfolio samples
 
-Independent, runnable examples of business workflows and software quality checks. All examples use fictional data and intentionally exclude production code, client information and credentials.
+Independent, runnable examples of the kind of systems I build as an AI Solutions Architect and web app developer: CRM workflows, multi-tenant SaaS and automation. All examples use fictional data and intentionally exclude production code, client information and credentials.
+
+## Case studies on Upwork
+
+My Upwork portfolio has three case studies of real products I designed and built. Their source code is private and is not in this repository; the screens in those case studies use fictitious demo data or a local test environment. The samples below are small, independent illustrations of some of the same ideas, written from scratch for this repository.
+
+| Case study | What it shows | Related samples here |
+| --- | --- | --- |
+| **Real-Estate CRM: From Listing to Closing** | A public website plus a private panel for one real-estate firm. Listings are checked before they go live, every lead gets a status and a next action, quotes are drafted from the listing's own data, and missing information blocks the next step. Next.js, TypeScript, Supabase. | [Intelligent CRM Dashboard](crm-dashboard-demo/) (lead stages and live indicators), [Real estate lead matching and review](#real-estate-lead-matching-and-review) (shortlist for human review) |
+| **Multi-tenant SaaS: Verified Payments, Controlled Access** | Each business gets its own workspace and client portal, with per-workspace roles and an audit log. Returning from checkout never activates an account: access opens only after the billing provider's signed webhook is verified. FastAPI, PostgreSQL, Next.js. | [Multi-tenant access control demo](tenant-isolation-demo/) (tenant scoping and roles). Webhook verification and billing are not covered by any sample here. |
+| **Real Estate Platform: Reviewed Listings, Prioritized Leads** | A bilingual real-estate site with an internal workspace. Agents draft listings against a checklist, only an admin can approve and publish, and buyer requests arrive as scored leads with a first-contact alert. Next.js, FastAPI, PostgreSQL. | [Real estate lead matching and review](#real-estate-lead-matching-and-review), [Agent capability routing & approval demo](agent-routing-demo/) (explicit approval before any write) |
+
+The samples are deliberately much smaller than those products. They show the control flow and the tests, not the full systems.
+
+## Samples
 
 | Sample | Skills demonstrated |
 | --- | --- |
